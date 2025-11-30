@@ -1,0 +1,38 @@
+{
+  "name": "purpleplex-theme",
+  "displayName": "purpleplex_",
+  "description": "feel the purple",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "purple",
+    "color-theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "purpleplex",
+        "uiTheme": "vs-dark",
+        "path": "./themes/purpleplex-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sensod9/purpleplex-theme"
+  },
+  "publisher": "sensod9",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "license": "MIT"
+}
